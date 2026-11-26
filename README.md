@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1b1d33,100:2c4a9c&height=170&section=header&text=Hi%2C%20I%27m%20Andr%C3%A9%20Rodrigues&fontSize=40&fontColor=f3f4fb&fontAlignY=40&desc=Full-stack%20developer%20-%20Backend%20%26%20Systems&descSize=16&descAlignY=65&descColor=c9cbe8" width="100%" />
+<h1>Hi, I'm André Rodrigues 👋</h1>
+<p><b>Full-stack developer · Backend & Systems</b></p>
 
 <a href="https://www.linkedin.com/in/andrerodrigues-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://andrerodrigues884.github.io/Portfolio/#/"><img src="https://img.shields.io/badge/Portfolio-2B2E4A?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
